@@ -24,11 +24,8 @@ jobs:
           curl -fsSL "$B/assets/photo1.jpg" -o assets/photo1.jpg
           curl -fsSL "$B/assets/photo2.jpg" -o assets/photo2.jpg
           curl -fsSL "$B/assets/photo3.png" -o assets/photo3.png
-          if command -v ffmpeg >/dev/null 2>&1; then
-            ffmpeg -y -loglevel error -i assets/photo3.png -vf scale=512:-2 -q:v 4 assets/photo3.jpg
-          else
-            python3 -c "from PIL import Image; Image.open('assets/photo3.png').convert('RGB').save('assets/photo3.jpg', quality=80)"
-          fi
+          python3 -m pip install --quiet --user pillow || python3 -m pip install --quiet --break-system-packages pillow
+          python3 -c "from PIL import Image; im = Image.open('assets/photo3.png').convert('RGB'); im = im.resize((512, 512)); im.save('assets/photo3.jpg', quality=80, optimize=True)"
           rm -f assets/photo3.png
           ls -la . assets
       - name: Commit and push
