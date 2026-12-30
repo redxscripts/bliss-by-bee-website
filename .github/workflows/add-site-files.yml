@@ -1,39 +1,21 @@
-name: Add site files
+name: Fix index and clean up
 on:
   push:
     branches: [main]
 permissions:
   contents: write
 jobs:
-  add:
+  fix:
     if: github.repository == 'redxscripts/bliss-by-bee-website'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download site files
-        run: |
+      - run: |
           set -euo pipefail
-          B=https://collect-every-data-nvgczi-preview.freebuff.site
-          mkdir -p assets
-          curl -fsSL "$B/" -o index.html
-          curl -fsSL "$B/styles.css" -o styles.css
-          curl -fsSL "$B/main.js" -o main.js
-          curl -fsSL "$B/cafe_data.json" -o cafe_data.json
-          curl -fsSL "$B/bliss_by_bee.md" -o bliss_by_bee.md
-          curl -fsSL "$B/cafe_website_template_data.md" -o cafe_website_template_data.md
-          curl -fsSL "$B/assets/photo1.jpg" -o assets/photo1.jpg
-          curl -fsSL "$B/assets/photo2.jpg" -o assets/photo2.jpg
-          curl -fsSL "$B/assets/photo3.png" -o assets/photo3.png
-          python3 -m pip install --quiet --user pillow || python3 -m pip install --quiet --break-system-packages pillow
-          python3 -c "from PIL import Image; im = Image.open('assets/photo3.png').convert('RGB'); im = im.resize((512, 512)); im.save('assets/photo3.jpg', quality=80, optimize=True)"
-          rm -f assets/photo3.png
-          ls -la . assets
-      - name: Commit and push
-        run: |
-          set -euo pipefail
+          sed -i 's|assets/photo3\.png|assets/photo3.jpg|g' index.html
+          git rm -q .github/workflows/add-site-files.yml
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A
-          if git diff --cached --quiet; then echo 'no changes'; exit 0; fi
-          git commit -m 'Upload BLISS BY BEE website files'
+          git add index.html
+          git commit -m 'Point the gallery to the JPEG dessert photo and remove the upload helper'
           git push
