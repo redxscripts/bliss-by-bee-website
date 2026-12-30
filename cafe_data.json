@@ -1,0 +1,201 @@
+{
+  "site": {
+    "title": "BLISS BY BEE | Cafe, Coffee & Pickleball Court in Karaikudi",
+    "metaDescription": "BLISS BY BEE is a cafe and coffee shop in Karaikudi, Tamil Nadu. Pizza, burgers, Asian bowls, speciality coffee, cheesecakes, kunafa and more. Plus a pickleball court. Rating 4.7 from 446 reviews.",
+    "language": "en-IN",
+    "currency": "INR",
+    "canonicalUrl": null
+  },
+  "brand": {
+    "name": "BLISS BY BEE",
+    "shortName": "Bliss by Bee",
+    "tagline": "Karaikudi's first cafe with a pickleball court",
+    "category": ["Cafe", "Coffee shop", "Pickleball court"],
+    "womenOwned": true,
+    "logoText": "BLISS BY BEE",
+    "description": "Bliss by Bee is unique cafe with first pickle ball court in Karaikudi providing world's Top picked menu. Starting from veg and non veg starters, Thin crust Pizzas, In house made Burgers, Asian Bowls ,Salads and fusion of Main course and also offering Speciality coffees , Ube ,Matcha and many beverages options and also lot of desserts options like New York Cheese cakes, Kunafas, Brownies, Tiramisu, Tresleches and celebration cakes and more.\nOne of the must visit spot in Tamilnadu to have its unique flavor and taste."
+  },
+  "contact": {
+    "phone": "+91 84385 39797",
+    "phoneAlt": "084385 39797",
+    "phoneLink": "tel:+918438539797",
+    "website": null,
+    "email": null,
+    "whatsapp": null,
+    "socialLinks": [],
+    "mapsLink": "https://maps.app.goo.gl/qkV2bf2KRSLCfpto9?g_st=aw",
+    "directionsLink": "https://www.google.com/maps/dir/?api=1&destination=BLISS+BY+BEE,+7th+St,+North+Subramaniapuram,+Vairavapuram,+Karaikudi,+Tamil+Nadu+630002&destination_place_id=ChIJuZ_TmNRnADsRuC31THfRR1U",
+    "reviewsLink": "https://search.google.com/local/reviews?placeid=ChIJuZ_TmNRnADsRuC31THfRR1U"
+  },
+  "location": {
+    "address": {
+      "line1": "BLISS BY BEE, 7th St",
+      "line2": "North Subramaniapuram, Vairavapuram",
+      "city": "Karaikudi",
+      "state": "Tamil Nadu",
+      "postalCode": "630002",
+      "country": "India",
+      "countryCode": "IN",
+      "full": "BLISS BY BEE, 7th St, North Subramaniapuram, Vairavapuram, Karaikudi, Tamil Nadu 630002, India"
+    },
+    "latitude": 10.0803816,
+    "longitude": 78.7843013,
+    "entranceLatitude": 10.0803792,
+    "entranceLongitude": 78.7843832,
+    "plusCode": "3QJM+5P Karaikudi, Tamil Nadu, India",
+    "timezone": "Asia/Kolkata",
+    "mapEmbed": "https://maps.google.com/maps?q=10.0803816,78.7843013&z=17&output=embed",
+    "streetViewPanoramaId": "ZmHkRH3n-aycNzTw-iWKjg",
+    "placeIds": {
+      "chIJ": "ChIJuZ_TmNRnADsRuC31THfRR1U",
+      "cidHex": "0x3b0067d498d39fb9:0x5547d1774cf52db8",
+      "cidDecimal": "15691361712230007929",
+      "kgId": "/g/11w32jvr5j"
+    }
+  },
+  "hours": {
+    "display": "Every day: 11:30 AM – 10:30 PM",
+    "timezone": "Asia/Kolkata",
+    "regular": [
+      { "day": "Monday", "open": "11:30", "close": "22:30" },
+      { "day": "Tuesday", "open": "11:30", "close": "22:30" },
+      { "day": "Wednesday", "open": "11:30", "close": "22:30" },
+      { "day": "Thursday", "open": "11:30", "close": "22:30" },
+      { "day": "Friday", "open": "11:30", "close": "22:30" },
+      { "day": "Saturday", "open": "11:30", "close": "22:30" },
+      { "day": "Sunday", "open": "11:30", "close": "22:30" }
+    ],
+    "holidayNotes": ["New Year's Day might affect these hours"]
+  },
+  "highlights": [
+    { "label": "Rating", "value": "4.7 / 5", "detail": "446 Google reviews" },
+    { "label": "Photos", "value": "250", "detail": "Guest and owner photos on Google Maps" },
+    { "label": "Pickleball court", "value": "On site", "detail": "Listed as the first pickleball court in Karaikudi" },
+    { "label": "Wheelchair access", "value": "Yes", "detail": "Entrance, parking lot and seating" },
+    { "label": "Women-owned", "value": "Yes", "detail": "Identifies as women-owned" }
+  ],
+  "about": {
+    "heading": "About Bliss by Bee",
+    "body": "Bliss by Bee is a cafe in Karaikudi, Tamil Nadu. It has a pickleball court, which it calls the first in Karaikudi. The kitchen serves veg and non-veg starters, thin-crust pizzas, in-house burgers, Asian bowls, salads and fusion main courses. The coffee bar offers speciality coffee, ube, matcha and many other drinks. The dessert counter has New York cheesecakes, kunafa, brownies, tiramisu, tres leches and celebration cakes.",
+    "facts": [
+      "Cafe, coffee shop and pickleball court",
+      "Women-owned business",
+      "Wheelchair accessible entrance, parking lot and seating",
+      "Open every day, 11:30 AM to 10:30 PM",
+      "4.7 stars from 446 Google reviews"
+    ]
+  },
+  "menu": {
+    "note": "Bliss by Bee has no official menu or price list on Google Maps. The items below are taken from the owner's description and from dishes named in guest reviews. Confirm names and prices with the cafe.",
+    "categories": [
+      {
+        "name": "Starters",
+        "items": ["Veg starters", "Non-veg starters", "Bang Bang Chicken Wings", "Popcorn Chicken", "Loaded Fries", "Korean Garlic Bun", "Korean Cheese Bun"]
+      },
+      {
+        "name": "Pizza & Pasta",
+        "items": ["Thin Crust Pizza", "Arrabbiata Pasta"]
+      },
+      {
+        "name": "Burgers & Sandwiches",
+        "items": ["In-house Burgers", "Karaikudi Monster Burger", "Veg Sandwich", "Paneer dish"]
+      },
+      {
+        "name": "Asian Bowls & Mains",
+        "items": ["Asian Bowls", "Chicken Mee Goreng", "Salads", "Fusion Main Course"]
+      },
+      {
+        "name": "Coffee & Drinks",
+        "items": ["Speciality Coffee", "Spanish Coffee Latte", "Ube", "Matcha", "Tea", "Other beverages"]
+      },
+      {
+        "name": "Desserts & Cakes",
+        "items": ["Kunafa", "Cream Cheese Kunafa", "Pistachio Kunafa Chocolate", "New York Cheesecake", "Japanese Cheesecake with Berry Topping", "Triple Chocolate Brownie", "Triple Chocolate Cake", "Italian Tiramisu", "Matilda Cake", "Tres Leches", "Half-Baked Cookie with Ice Cream", "Celebration Cakes"]
+      }
+    ]
+  },
+  "gallery": {
+    "totalOnGoogle": 250,
+    "samplePhotos": [
+      "https://lh3.googleusercontent.com/grass-cs/AL4_8WhDv2gZFi6L-MGY888e17ZIS7hhyVE23N3mRK7CBYPkQyQ5Fo74pLVp6Thucd5ep8Hb5oFkvRePeFQ6ukkiKCERUUxIxCry2KP1WNWpB8UCAU6CJvSL3iGIZXs2hPUxDAro7I6219iagFd9",
+      "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0L6wMrbSq3uI5tSB7ihldvpc5N2-HaT58VSIhOaoptc-DZha0fSSLRotDYfaeRcJ65dSKNJ0vYHpkFR4uFO0TBOCHpEXpmUa-JgqKTcigSUaTlJxnOAlFA4l-AwY-Lcp4HE0Lmo4VYq0",
+      "https://lh3.googleusercontent.com/grass-cs/AL4_8WjvLhlgXxMA8L8PkpJqEnKJoVeg2-oibqHBYkFCYbV8_vsIIf7cO0n3GkgjDSsjFQk8CwRzobFHczhuJ5W9sxQoM1eAbQwv2Pg7OsgXIDKyQSN5EnrFfYPT1tH5Uz--xE0gmiNI_L9Uoi5w"
+    ],
+    "photoNote": "These are Google-hosted thumbnails from the public place page. Use your own photos on the live site to avoid licensing issues."
+  },
+  "reviews": {
+    "rating": 4.7,
+    "count": 446,
+    "distribution": { "5": 359, "4": 57, "3": 13, "2": 4, "1": 13 },
+    "topics": [
+      { "name": "kunafa", "mentions": 13 },
+      { "name": "cheesecake", "mentions": 10 },
+      { "name": "triple chocolate brownie", "mentions": 6 },
+      { "name": "tiramisu", "mentions": 5 },
+      { "name": "korean cheese bun", "mentions": 4 },
+      { "name": "cream cheese kunafa", "mentions": 2 },
+      { "name": "matilda cake", "mentions": 2 },
+      { "name": "popcorn chicken", "mentions": 2 },
+      { "name": "pistachio kufana chocolate", "mentions": 2 },
+      { "name": "loaded fries", "mentions": 2 }
+    ],
+    "testimonials": [
+      { "author": "Prem Kumar", "rating": 5, "when": "a month ago", "text": "Had a wonderful experience at this cafe! We tried quite a variety of dishes, including Bang Bang Chicken Wings, Karaikudi Monster Burger, Arrabbiata Pasta, Chicken Mee Goreng, Veg Sandwich, Spanish Coffee Latte, Tea, and Italian Tiramisu – and honestly, everything was really good!" },
+      { "author": "Arun kumar", "rating": 3, "when": "a month ago", "text": "Such a top tier dining spot, the vibe was chill and the decor was spot on. Kudos to the owner for bringing that metro city vibes to Karaikudi. Looks like most of the staff aren't from around here, but they were super polite and respectful." },
+      { "author": "Inba", "rating": 5, "when": "a month ago", "text": "absolute gem of Karaikudi! The owner has put so much heart and soul into creating this spot. The research done on each ingredient really shows in every bite—quality is 10/10. Great ambiance, excellent service and world-class standards right here. Highly recommended." },
+      { "author": "Google user", "rating": 5, "when": "recent", "text": "Visited Bliss by Bee, and what a wonderful experience it was! We tried the Triple Chocolate Cake, Japanese Cheesecake with Berry Topping, and a Half-Baked Cookie with Ice Cream. Every single dessert was absolutely delicious!" },
+      { "author": "Google user", "rating": 5, "when": "recent", "text": "Had such a wonderful experience at Bliss by Bee! Planned a simple birthday celebration for my husband, and they made it even more special than I expected. The staff were so friendly and sweet that they joined us in the celebration too!" }
+    ],
+    "quotes": [
+      "Ordered korean garlic bun, Matilda cake, a paneer dish and coffee.",
+      "Hi Folks, it is an ultimate place to hangout with your friends and family."
+    ]
+  },
+  "siteMap": [
+    { "page": "Home", "sections": ["Hero", "Highlights", "About preview", "Popular menu items", "Gallery preview", "Reviews preview", "Visit us (hours + map + phone)", "Footer"] },
+    { "page": "About", "sections": ["Story", "What makes us special (pickleball court, women-owned, wheelchair access)", "Kitchen and coffee bar"] },
+    { "page": "Menu", "sections": ["Starters", "Pizza & Pasta", "Burgers & Sandwiches", "Asian Bowls & Mains", "Coffee & Drinks", "Desserts & Cakes"] },
+    { "page": "Gallery", "sections": ["Food photos", "Ambience photos", "Pickleball court"] },
+    { "page": "Reviews", "sections": ["Rating summary", "Topic chips", "Guest quotes", "Link to Google reviews"] },
+    { "page": "Contact", "sections": ["Address", "Map embed", "Hours", "Phone link", "Directions button"] }
+  ],
+  "seo": {
+    "title": "BLISS BY BEE – Cafe & Pickleball Court in Karaikudi",
+    "description": "Cafe, coffee shop and pickleball court at 7th St, North Subramaniapuram, Vairavapuram, Karaikudi, Tamil Nadu 630002. Open daily 11:30 AM – 10:30 PM. Call +91 84385 39797.",
+    "keywords": ["cafe in Karaikudi", "coffee shop Karaikudi", "pickleball court Karaikudi", "Bliss by Bee", "dessert cafe Tamil Nadu", "kunafa Karaikudi", "cheesecake Karaikudi"],
+    "openGraph": {
+      "title": "BLISS BY BEE | Cafe in Karaikudi",
+      "description": "4.7 stars from 446 reviews. Coffee, pizza, burgers, Asian bowls and desserts. Open daily 11:30 AM – 10:30 PM.",
+      "image": "photo_hero_from_gallery"
+    }
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "BLISS BY BEE",
+    "description": "Cafe, coffee shop and pickleball court in Karaikudi, Tamil Nadu.",
+    "telephone": "+918438539797",
+    "servesCuisine": ["Cafe", "Coffee", "Asian", "Italian", "Desserts"],
+    "priceRange": null,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7th St, North Subramaniapuram, Vairavapuram",
+      "addressLocality": "Karaikudi",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "630002",
+      "addressCountry": "IN"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 10.0803816, "longitude": 78.7843013 },
+    "hasMap": "https://maps.app.goo.gl/qkV2bf2KRSLCfpto9?g_st=aw",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:30", "closes": "22:30" }
+    ],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": 4.7, "reviewCount": 446, "bestRating": 5 },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Wheelchair accessible entrance", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Wheelchair accessible parking lot", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Wheelchair accessible seating", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Pickleball court", "value": true }
+    ]
+  }
+}
